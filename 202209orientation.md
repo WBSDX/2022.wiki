@@ -1,7 +1,5 @@
-Welcome to WBS. This page is for the orientation event on September 27. Contents will be updated until the event day. 
-if you have questions, contact via email at **wbs-dx[at]list.waseda.jp** (change[at]to@).
-
-Before asking questions, see [FAQ](https://github.com/WBSDX/help/wiki/Q&A(20210922))
+Welcome to WBS. 
+This wiki page is a summary of the new students' orientations and events by the DX Committee for those who are enrolling for the Fall 2022 semester. The information on this wiki page will be updated from time to time until the day of the DX Orientation (September 27), so please check back from time to time before the day of the DX Orientation (We recommend that you bookmark this page).
 
 ## **Message from DX committee members**
 
