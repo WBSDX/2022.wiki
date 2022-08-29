@@ -19,6 +19,9 @@ Important things to know before joining the online classes by Prof. Maki. These 
     * https://www.youtube.com/watch?v=QC_8-O6jnso
 
 ***
+## Orientation Schedule and General Information for Incoming Students in September 2022
+1. [Event and Orientation Schedule](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/07/01_event_orientation_schedule.pdf)
+2. [Scholarship Registratoin](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/07/03_scholarship.pdf) 
 
 ## What you need to do before the day
 0. Set up your Waseda email.[(manual)](https://www.waseda.jp/navi/e/mywaseda/initial.html)
