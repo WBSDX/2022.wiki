@@ -22,6 +22,12 @@ Important things to know before joining the online classes by Prof. Maki. These 
 ## Orientation Schedule and General Information for Incoming Students in September 2022
 1. [Event and Orientation Schedule](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/07/01_event_orientation_schedule.pdf)
 2. [Scholarship Registratoin](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/07/03_scholarship.pdf) 
+3. [Japanese Language Course Registration (1)](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/07/d92785a2434d7c507d62af60c19429af.pdf)
+4. [Japanese Language Registration (2)](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/07/251b4f655ea2ea29a2a7a7dcd1194ff1.pdf)
+5. [2022 Orientation for International Students by Center for International Education](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/07/adacc56a459fe893a67ca9086c79d435.pdf)
+6. [Student Regular Health Check-up for students enrolled in September 2022 by Health Support Center](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/07/20220721_Student_Regular_Health_Checkup.pdf)
+7. [Waseda University Residence Life Center](https://www.waseda.jp/inst/rlc/en/)
+8. [Access Map to Waseda Business School](https://www.waseda.jp/fcom/wbs/en/access)
 
 ## What you need to do before the day
 0. Set up your Waseda email.[(manual)](https://www.waseda.jp/navi/e/mywaseda/initial.html)
