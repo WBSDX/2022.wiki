@@ -28,9 +28,9 @@ Important things to know before joining the online classes by Prof. Maki. These 
 8. [Access Map to Waseda Business School](https://www.waseda.jp/fcom/wbs/en/access)
 
 ## Entrance Ceremony and New Student Orientation
-  September 21, 2022 on Zoom
-  13:30 - 14:00 Entrance Ceremony by Graduate School of Business and Finance
-  14:00 - 15:30 New Student Orientation (Student Support, Facilities, Course Registration, Scholarship etc.)
+> **September 21, 2022 on Zoom**
+  *13:30 - 14:00 Entrance Ceremony by Graduate School of Business and Finance
+  *14:00 - 15:30 New Student Orientation (Student Support, Facilities, Course Registration, Scholarship etc.)
   *Zoom Meeting Information will be posted when it's ready.
 
 ## What you need to do before the day
