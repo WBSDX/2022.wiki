@@ -33,6 +33,10 @@ Important things to know before joining the online classes by Prof. Maki. These 
 2.  14:00 - 15:30 New Student Orientation (Student Support, Facilities, Course Registration, Scholarship etc.)
 3.  Zoom Meeting Information will be posted when it's ready.
 
+## Academic Calendar and Class Schedule
+1. [Academic Calendar 2022](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/06/54c19afc86672c7b27ce140ea7477dba.pdf)
+2. [Class Schedule](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/03/204f7953acdb36b333beb5f3f1ee78b1.pdf)
+
 ## What you need to do before the day
 0. Set up your Waseda email.[(manual)](https://www.waseda.jp/navi/e/mywaseda/initial.html)
 1. Create Zoom/Slack/Miro accounts with your waseda email address
