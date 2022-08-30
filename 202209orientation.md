@@ -37,7 +37,19 @@ Important things to know before joining the online classes by Prof. Maki. These 
 1. [Academic Calendar 2022](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/06/54c19afc86672c7b27ce140ea7477dba.pdf)
 2. [Class Schedule](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/03/204f7953acdb36b333beb5f3f1ee78b1.pdf)
 
-## What you need to do before the day
+## WBS Bulletin
+
+WBS Bulletin explains curriculum, completion requirements, Grading System, Awards, University Student Services etc. will be posted on this wiki page when it's ready.
+
+## New Student Orientation (scheduled on Sep.21, 2022) Slides
+
+Will be posted on this wiki page when it's ready.
+
+## Guideline for the Course Registration for AY2022 Fall
+
+Will be used for the new student orientation on Sep. 21 and also be posted on this wiki page when it's ready.
+
+## What students are requested to do before the DX Committee's orientation on September 27, 2022
 0. Set up your Waseda email.[(manual)](https://www.waseda.jp/navi/e/mywaseda/initial.html)
 1. Create Zoom/Slack/Miro accounts with your waseda email address
 2. Create HBS accounts and download case material
