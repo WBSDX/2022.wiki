@@ -147,9 +147,7 @@ Make the most of the library for your learning! Below are some tips on how to us
 The University Library [website](https://www.waseda.jp/library/en/)
 * [WINE](https://waseda.primo.exlibrisgroup.com/discovery/search?vid=81SOKEI_WUNI:WINE&lang=en) to search the collections and resources (books/ journals/ articles)
 * [E-Resource Portal](https://waseda-jp.libguides.com/imas-e) to search online databases subscribed by the University. Click [here](https://waseda.app.box.com/s/z3l7ptfvc42yx1f9g63iombkqllpkxsz) for the list.
-
-***
-*By logging in to Off-Campus Access in advance, you can use the service from home or other off-campus locations. Click [here](https://www.waseda.jp/library/news-en/2020/04/15/8582/) for details.
+> *By logging in to [Off-Campus Access](https://www.waseda.jp/library/news-en/2020/04/15/8582/) in advance, you can use the service from home or other off-campus locations.
 * Research Support: [Guides and Tutorials – Waseda University Library,Waseda University](https://www.waseda.jp/library/en/services/research-support/tutorial/)
 * Guidance Video: [How to Use Library Resources Efficiently ](https://www.waseda.jp/library/en/services/research-support/tutorial/) (Sign in from [Waseda University Login])
 * [Scopus](https://waseda.pure.elsevier.com/en/organisations/graduate-school-of-business-and-finance) profiles of WBS members and a list of their research outputs.
