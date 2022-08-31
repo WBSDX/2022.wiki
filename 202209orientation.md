@@ -136,7 +136,7 @@ See also **https://github.com/WBSDX/help/wiki/About-WBS-All-slack** for more inf
 
 ### Accessing to HBS course material
 1. Create your account on HBS
-    * [How to create account]([Students - Accessing a CP.pdf](https://github.com/WBSDX/help/files/7150754/Students.-.Accessing.a.CP.pdf))
+    * [How to create account]([Guide_Accessing HBP case material.pdf](https://github.com/WBSDX/help/files/7150754/Students.-.Accessing.a.CP.pdf))
     * [Course URL](https://hbsp.harvard.edu/import/861930) to access
 
 2．Download and read **Learning by the Case Method** before the orientation.
