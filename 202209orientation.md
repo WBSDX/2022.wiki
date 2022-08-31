@@ -141,6 +141,20 @@ See also **https://github.com/WBSDX/help/wiki/About-WBS-All-slack** for more inf
 
 2．Download and read **Learning by the Case Method** before the orientation.
 
+###　How to use the library reference service
+Make the most of the library for your learning! Below are some tips on how to use the University Library and the Faculty of Commerce Library.
+The University Library [website](https://www.waseda.jp/library/en/)
+・WINE to search the collections and resources (books/ journals/ articles)
+・E-Resource Portal to search online databases subscribed by the University. Click here for the list.
+*By logging in to Off-Campus Access in advance, you can use the service from home or other off-campus locations. Click here for details.
+・Research Support: Guides and Tutorials – Waseda University Library,Waseda University
+・Guidance Video: How to Use Library Resources Efficiently (Sign in from [Waseda University Login])
+
+The Faculty of Commerce Library(website, 10F, Building 11)
+・User Guide (PDF)
+・List of Databases and CD-ROMs 2022/4 ver. (PDF)
+・Students’ Reading Room (B1F, Building 11)
+
 ### miro
 miro is whiteboard service for the Web and iOS/Android. Please take a look at following manual and create your account. Then apply for education offer. 
 * [Miro Academy](https://academy.miro.com/courses/getting-started-with-miro)
