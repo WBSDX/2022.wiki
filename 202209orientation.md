@@ -143,9 +143,10 @@ See also **https://github.com/WBSDX/help/wiki/About-WBS-All-slack** for more inf
 
 ### How to use the library reference service
 Make the most of the library for your learning! Below are some tips on how to use the University Library and the Faculty of Commerce Library.
+
 The University Library [website](https://www.waseda.jp/library/en/)
 * [WINE](https://waseda.primo.exlibrisgroup.com/discovery/search?vid=81SOKEI_WUNI:WINE&lang=en) to search the collections and resources (books/ journals/ articles)
-* [E-Resource Portal](https://waseda-jp.libguides.com/imas-e)to search online databases subscribed by the University. Click [here](https://waseda.app.box.com/s/z3l7ptfvc42yx1f9g63iombkqllpkxsz) for the list.
+* [E-Resource Portal](https://waseda-jp.libguides.com/imas-e) to search online databases subscribed by the University. Click [here](https://waseda.app.box.com/s/z3l7ptfvc42yx1f9g63iombkqllpkxsz) for the list.
 *By logging in to Off-Campus Access in advance, you can use the service from home or other off-campus locations. Click [here](https://www.waseda.jp/library/news-en/2020/04/15/8582/) for details.
 * Research Support: [Guides and Tutorials – Waseda University Library,Waseda University](https://www.waseda.jp/library/en/services/research-support/tutorial/)
 * Guidance Video: [How to Use Library Resources Efficiently ](https://www.waseda.jp/library/en/services/research-support/tutorial/) (Sign in from [Waseda University Login])
@@ -155,8 +156,6 @@ The Faculty of Commerce Library([website](https://www.waseda.jp/library/en/libra
 * [User Guide](https://waseda.app.box.com/s/t89j2syoch9lrehwqi9nj73mxjxifqz0) (PDF)
 * [List of Databases and CD-ROMs](https://waseda.app.box.com/s/ejogsfhgke5fdgx52hj92km88fsheohf) 2022/4 ver. (PDF)
 * [Students’ Reading Room](https://www.waseda.jp/library/en/libraries/room/#anc_21) (B1F, Building 11)
-
-Scopus profiles of WBS members and a list of their research outputs
 
 ### miro
 miro is whiteboard service for the Web and iOS/Android. Please take a look at following manual and create your account. Then apply for education offer. 
