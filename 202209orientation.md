@@ -134,12 +134,12 @@ We will use slak for chat during the event. It has more function comparing with 
 
 See also **https://github.com/WBSDX/help/wiki/About-WBS-All-slack** for more information.
 
-### Accessing to HBS Case material
+### Accessing to HBS Case materials
 1. Create your account on HBP（Harvard Business Publishing Education)
     * [How to create account]([Guide_Accessing HBP case material.pdf](https://github.com/WBSDX/help/files/7150754/Students.-.Accessing.a.CP.pdf))
     * [Case material "Learning by the Case Method" URL](https://hbsp.harvard.edu/import/861930) to access
 
-2．Download and read **Learning by the Case Method** before the orientation.
+2. Download and read **Learning by the Case Method** before the orientation.
 
 ### How to use the library reference service
 Make the most of the library for your learning! Below are some tips on how to use the University Library and the Faculty of Commerce Library.
