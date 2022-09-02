@@ -78,7 +78,7 @@ September 27
 | time | contents |
 | ------------- | ------------- |
 |13:00 - 14:10| Introductory Session (attendance required)|
-|14:10 - 14:30|About LinkedIn learning(attendance required)|
+|14:10 - 14:30|About LinkedIn learning (attendance required)|
 |14:40 - 16:30| Workshop (attendance required)|
 |16:40 - 17:40| How I leveraged WBS? (attendance required)|
 |17:40 - 18:00| Wrap-up (attendance required)|
