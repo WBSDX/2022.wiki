@@ -69,11 +69,15 @@ Passcode: 398368
 
 **This zoom link above was also e-mailed to our new students' Waseda e-mail account on Sep.21.
 
+September 26
 | time | contents |
 | ------------- | ------------- |
-|9:30 - 11:30 | [help desk](https://github.com/WBSDX/help/wiki/202109orientation#tech-help-desk-for-the-event) (attendance optional)|
+|20:00 - | [help desk](https://github.com/WBSDX/help/wiki/202109orientation#tech-help-desk-for-the-event) (attendance optional)|
 
-|13:00 - 14:15| Introductory Session (attendance required)|
+September 27
+| time | contents |
+| ------------- | ------------- |
+|13:00 - 14:20| Introductory Session (attendance required)|
 |14:30 - 17:00| Workshop (attendance required)|
 |17:00 - 18:00| How I leveraged WBS? (attendance required)|
 |18:00 - 18:15| Wrap-up (attendance required)|
