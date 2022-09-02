@@ -58,7 +58,7 @@ Will be used for the new student orientation on Sep. 21 and also be posted on th
 
 ***
 
-### Time table for the event
+## DX Committee's Orientation : Time table
 Date & Time: September 27,  13:00 – 18:00 JST, @ZOOM
 
 Zoom link: 
