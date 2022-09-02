@@ -43,11 +43,10 @@ WBS Bulletin explains curriculum, completion requirements, Grading System, Award
 
 ## New Student Orientation (scheduled on Sep.21, 2022) Slides
 
-Will be posted on this wiki page when it's ready.
+Will be used for the new student orientation on Sep. 21 and be posted on this wiki page when it's ready.
 
 ## Guideline for the Course Registration for AY2022 Fall
-
-Will be used for the new student orientation on Sep. 21 and also be posted on this wiki page when it's ready.
+[Guideline for the Course Registration](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/09/202209_Fall_tebiki_MBA_E.pdf)
 
 ## What students are requested to do before the DX Committee's orientation on September 27, 2022
 0. Set up your Waseda email.[(manual)](https://www.waseda.jp/navi/e/mywaseda/initial.html)
