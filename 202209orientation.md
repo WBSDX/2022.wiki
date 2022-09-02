@@ -130,7 +130,7 @@ We will use slak for chat during the event. It has more function comparing with 
 * After you have obtained your own "Waseda ID", please log in to "MyWaseda" (WU's academic portal site) and obtain your own Waseda e-mail address following the instruction.
 * Then, you will be asked to join Slack with your Waseda e-mail address.
 
-** https://join.slack.com/t/wbs-all/shared_invite/zt-w7el5t8k-La8eOF3HYCdphdHtSXJpEg ** is invitation link for WBS workspace(original one sent via email is expired.
+** https://join.slack.com/t/wbs-all/shared_invite/zt-w7el5t8k-La8eOF3HYCdphdHtSXJpEg ** is invitation link for WBS workspace.
 
 See also **https://github.com/WBSDX/help/wiki/About-WBS-All-slack** for more information.
 
