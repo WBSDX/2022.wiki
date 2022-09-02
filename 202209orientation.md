@@ -77,11 +77,12 @@ September 26
 September 27
 | time | contents |
 | ------------- | ------------- |
-|13:00 - 14:20| Introductory Session (attendance required)|
-|14:30 - 17:00| Workshop (attendance required)|
-|17:00 - 18:00| How I leveraged WBS? (attendance required)|
-|18:00 - 18:15| Wrap-up (attendance required)|
-|18:15 - |Social Gathering online (attendance optional)|
+|13:00 - 14:10| Introductory Session (attendance required)|
+|14:10 - 14:30|About LinkedIn learning(attendance required)|
+|14:40 - 16:30| Workshop (attendance required)|
+|16:40 - 17:40| How I leveraged WBS? (attendance required)|
+|17:40 - 18:00| Wrap-up (attendance required)|
+|18:30 - 20:00|Social Gathering online (attendance optional)|
 
 ### Social Gathering on Sep. 27th
 We are planning an online social gathering for students to get to know well each other after the DX committee's orientation is finished. This event will be organized by WBS Student Society(WBS3). Details will be updated on this wiki page when it's ready.
