@@ -79,10 +79,8 @@ Passcode: 398368
 |18:00 - 18:15| Wrap-up (attendance required)|
 |18:15 - |Social Gathering online (attendance optional)|
 
-### Social event on Sep. 22nd
-We will use Evntc for social event. Details will be announced on separate page.
-* https://github.com/WBSDX/help/wiki/How-to-join-WBS-social-event-on-Sep-22%EF%BC%88How-to-use-EVNTC%EF%BC%89
-
+### Social Gathering on Sep. 27th
+We are planning an online social gathering for students to get to know well each other after the DX committee's orientation is finished. This event is will be organized by WBS Student Society(WBS3). Details will be updated on this wiki page when it's ready.
 
 
 ### Tech help desk for the event
