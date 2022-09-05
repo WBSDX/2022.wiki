@@ -91,7 +91,7 @@ We are planning an online social gathering for students to get to know well each
 ### Tech help desk for the event
 If you are not tech person, don't worry!
 
-We will have IT help desk on Sep. 22nd.(Also on 18th(based on requests). To join the session, please contact us at [help-desk](https://wbs-all.slack.com/archives/C01S4HJFCSU) on WBS Slack. Details will be posted on here. If you have problem accessing slack,contact via email at **wbs-dx[at]list.waseda.jp** (change[at]to@).
+We will have IT help desk on Sep. 26th. To join the session, please contact us at [help-desk](https://wbs-all.slack.com/archives/C01S4HJFCSU) on WBS Slack. Details will be posted on here. If you have problem accessing slack,contact via email at **wbs-dx[at]list.waseda.jp** (change[at]to@).
 
 >  https://zoom.us/j/97136494160?pwd=aStLTHJGTTB0ZnN3VmFTMWcxdW9Tdz09
 
