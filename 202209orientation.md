@@ -59,7 +59,7 @@ Will be used for the new student orientation on Sep. 21 and be posted on this wi
 
 ## DX Committee's Orientation : Time table
 
-DX Committee's help desk : Date & Time: September 26,  20:00 – 12:00 JST, @ZOOM
+DX Committee's help desk : Date & Time: September 26,  20:00 – 22:00 JST, @ZOOM
 
 DX Committee's Orientation : Date & Time: September 27,  13:00 – 18:00 JST, @ZOOM
 
