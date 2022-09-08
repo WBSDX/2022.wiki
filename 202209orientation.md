@@ -6,7 +6,7 @@ This wiki page is a summary of the new students' orientations and events opened 
 ### Welcome message
 Short messages from DX committee members, who is coordinating the event.
 
-* **https://youtu.be/x3oIInLoa48**
+* **https://youtu.be/ofXaz3EeF34 **
 
 ### How to make your online class effective(New Way of Learning in COVID-19 Era)
 Important things to know before joining the online classes by Prof. Maki. These ideas are also important to make this orientation effective. Please watch this before the orientation and make yourself ready for it!
