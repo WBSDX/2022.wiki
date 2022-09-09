@@ -22,7 +22,9 @@ Short messages from DX committee members, who is coordinating the event.
 > **September 21, 2022 on Zoom**
 1.  13:30 - 14:00 Entrance Ceremony by Graduate School of Business and Finance
 2.  14:00 - 15:30 New Student Orientation (Student Support, Facilities, Course Registration, Scholarship etc.)
-3.  Zoom Meeting Information will be posted when it's ready.
+[URL:https://zoom.us/j/97717303084?pwd=KzY1bmM1ZWt0N25Kb09lTmlRSzVxdz09](https://zoom.us/j/97717303084?pwd=KzY1bmM1ZWt0N25Kb09lTmlRSzVxdz09)
+Zoom ID: 977 1730 3084
+Passcoade:734423
 
 ## Academic Calendar and Class Schedule
 1. [Academic Calendar 2022](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/06/54c19afc86672c7b27ce140ea7477dba.pdf)
