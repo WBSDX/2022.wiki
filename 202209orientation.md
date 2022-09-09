@@ -60,8 +60,6 @@ DX Committee's Orientation : Date & Time: September 27,  13:00 – 18:00 JST, @Z
 Meeting ID: 971 3649 4160  
 Passcode: 033826
 
-**This zoom link above was also e-mailed to our new students' Waseda e-mail account on Sep.21.
-
 | time | contents |
 | ------------- | ------------- |
 |20:00 - | [help desk](https://github.com/WBSDX/help/wiki/202109orientation#tech-help-desk-for-the-event) (attendance optional)|
