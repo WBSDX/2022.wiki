@@ -96,13 +96,12 @@ We will have IT help desk on Sep. 26th. To join the session, please contact us a
 
 ## Basic manual for Tools
 ### Waseda Moodle
-Waseda moodle is used for lectures. Please take a look at users guide before the lecture starts.
+Waseda moodle is used for lectures. Please take a look at users guide before the lecture starts.  
+* [Waseda Moodle Users Guide]  
+https://www.waseda.jp/navi/e/wsdmoodle/index.html
 
-* [Waseda Moodle Users Guide]
-    * https://www.waseda.jp/navi/e/wsdmoodle/index.html
-
-* [Waseda Moodle Manual]
-    * https://wnpspt.waseda.jp/student_en/wsdmoodle/
+* [Waseda Moodle Manual]  
+https://wnpspt.waseda.jp/student_en/wsdmoodle/
 
 ### Zoom
 We will use Zoom for online lectures. If you haven't used it before, please take a look at following getting started guide.
