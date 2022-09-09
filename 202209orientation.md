@@ -23,7 +23,6 @@ Short messages from DX committee members, who is coordinating the event.
 1.  13:30 - 14:00 Entrance Ceremony by Graduate School of Business and Finance
 2.  14:00 - 15:30 New Student Orientation (Student Support, Facilities, Course Registration, Scholarship etc.)
 [URL:https://zoom.us/j/97717303084?pwd=KzY1bmM1ZWt0N25Kb09lTmlRSzVxdz09](https://zoom.us/j/97717303084?pwd=KzY1bmM1ZWt0N25Kb09lTmlRSzVxdz09)
-
 Zoom ID: 977 1730 3084
 Passcoade:734423
 
