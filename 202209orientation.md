@@ -62,7 +62,7 @@ Passcode: 033826
 
 | time | contents |
 | ------------- | ------------- |
-|20:00 - | [help desk](https://github.com/WBSDX/help/wiki/202109orientation#tech-help-desk-for-the-event) (attendance optional)|
+|20:00 - | help desk (attendance optional)|
 
 >September 27 DX Committee's Orientation  
 [Zoom link:https://zoom.us/j/97218289993?pwd=akZSdWNoOEx3S1JtMXk3Z1o3R3VQdz09](https://zoom.us/j/97218289993?pwd=akZSdWNoOEx3S1JtMXk3Z1o3R3VQdz09)  
