@@ -1,5 +1,5 @@
 Welcome to Waseda Business School!  
-This wiki page is a summary of the new students' orientations and events opened by the DX Committee for those who are enrolling for the Fall 2022 semester. The information on this wiki page will be updated from time to time until the day of the DX Orientation (September 27, 2022), so please check back from time to time before the day of the DX Orientation (We recommend that you bookmark this page).
+This wiki page is a summary of the new students' orientations and events opened by the DX Committee for those who are enrolling in the Fall 2022 semester. The information on this wiki page will be updated from time to time until the day of the DX Orientation (September 27, 2022), so please check back from time to time before the day of the DX Orientation (We recommend that you bookmark this page).
 
 ## **Message from DX committee members**
 
