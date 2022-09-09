@@ -136,9 +136,8 @@ To participate events and lectures,following you must know how to operate follow
 * [How to raise hand during meeting](https://support.zoom.us/hc/en-us/articles/115001286183)
 * [Move between breakoutrooms](https://support.zoom.us/hc/en-us/articles/115005769646-Participating-in-breakout-rooms)
 
-**USE ZOOM ACCOUNT WITH WBS EMAIL ADRESS**
+**USE ZOOM ACCOUNT WITH WASEDA EMAIL ADRESS**
 Some of professors restrict access to their zoom meeting by email. They also take attendance automatically using zoom's function. Therefore, students must use their waseda email address for zoom account.
-
 
 
 ### Slack
@@ -181,3 +180,10 @@ miro is whiteboard service for the Web and iOS/Android. Please take a look at fo
     * Miro provides [education plan](https://help.miro.com/hc/en-us/articles/360017730473-Education-Plan) for students(Free for 2 years). Register after your students ID becomes available.
 * Create your self introduction board at the event page([link](https://miro.com/app/board/o9J_lxRDnkQ=/) password: wbs20210922)
 
+### FYI: How to make your online class effective(New Way of Learning in COVID-19 Era)
+Waseda University has returned to the policy of conducting all classes in-person, in principle, since the Fall semester 2022. Please understand that WBS is not an exception of this university's policy and has requested faculty members to meet in classrooms except for students who were infected by Covid-19 and thus must stay at home until recovery. The following videos are just for your reference, which were prepared two years ago in the midst of the pandemic crisis.
+
+* WBS DX Orientation 01 - The Effectiveness of Online Classes
+    * https://www.youtube.com/watch?v=dEgfmNyD3Fs
+* WBS DX Orientation 02 - Video on During Online Class
+    * https://www.youtube.com/watch?v=QC_8-O6jnso
