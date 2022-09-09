@@ -46,7 +46,7 @@ Will be used for the new student orientation on Sep. 21 and be posted on this wi
 1. Create Zoom/Slack/Miro accounts with your waseda email address
 2. Create HBS accounts and download case material
 3. Create self introduction on Miro([link](https://miro.com/app/board/o9J_lxRDnkQ=/) password: wbs20210922)
-4. Optional, if you are planning to join the social event after the orientation, take a look at [Social event](https://github.com/WBSDX/help/wiki/How-to-use-EVNTC-on-WBS-orientation)
+4. Optional, if you are planning to join the social event after the orientation, take a look at this social event flyer. (Flyer be updated later)
 
 ***
 
