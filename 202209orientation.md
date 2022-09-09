@@ -5,16 +5,7 @@ This wiki page is a summary of the new students' orientations and events opened 
 
 ### Welcome message
 Short messages from DX committee members, who is coordinating the event.
-
 * **https://youtu.be/ofXaz3EeF34 **
-
-### How to make your online class effective(New Way of Learning in COVID-19 Era)
-Important things to know before joining the online classes by Prof. Maki. These ideas are also important to make this orientation effective. Please watch this before the orientation and make yourself ready for it!
-
-* WBS DX Orientation 01 - The Effectiveness of Online Classes
-    * https://www.youtube.com/watch?v=dEgfmNyD3Fs
-* WBS DX Orientation 02 - Video on During Online Class
-    * https://www.youtube.com/watch?v=QC_8-O6jnso
 
 ***
 ## Orientation Schedule and General Information for Incoming Students in September 2022
