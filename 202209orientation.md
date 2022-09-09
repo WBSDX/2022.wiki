@@ -143,7 +143,7 @@ Some of professors restrict access to their zoom meeting by email. They also tak
 
 ### Slack
 We will use slack for chat during the event. It has more function comparing with Zoom chat. If you haven't used it before, please take a look at getting started guide by slack.
-* https://slack.com/intl/ja-jp/help/categories/360000049043-Getting-started
+* [https://slack.com/intl/en-in/help/categories/360000049043](https://slack.com/intl/en-in/help/categories/360000049043)
 * "Waseda ID" will be necessary to obtain Waseda mail, and this ID will be uploaded onto WU Web Entrance Registration System on Sep.9th
 * After you have obtained your own "Waseda ID", please log in to "MyWaseda" (WU's academic portal site) and obtain your own Waseda e-mail address following the instruction.
 * Then, you will be asked to join Slack with your Waseda e-mail address.　Link to "WBS Slack" will be e-mailed to your Waseda e-mail account around Sep. 20, 2022. 
