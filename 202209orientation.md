@@ -52,17 +52,12 @@ Will be used for the new student orientation on Sep. 21 and be posted on this wi
 
 ## DX Committee's Orientation : Time table
 
-DX Committee's help desk : Date & Time: September 26,  20:00 – 22:00 JST, @ZOOM
-
+DX Committee's help desk : Date & Time: September 26,  20:00 – 22:00 JST, @ZOOM  
 DX Committee's Orientation : Date & Time: September 27,  13:00 – 18:00 JST, @ZOOM
 
->September 26
-
-Zoom link: 
- https://zoom.us/j/97136494160?pwd=aStLTHJGTTB0ZnN3VmFTMWcxdW9Tdz09
-
-Meeting ID: 971 3649 4160
-
+>September 26 Help Desk  
+[Zoom link:https://zoom.us/j/97136494160?pwd=aStLTHJGTTB0ZnN3VmFTMWcxdW9Tdz09](https://zoom.us/j/97136494160?pwd=aStLTHJGTTB0ZnN3VmFTMWcxdW9Tdz09)  
+Meeting ID: 971 3649 4160  
 Passcode: 033826
 
 **This zoom link above was also e-mailed to our new students' Waseda e-mail account on Sep.21.
@@ -71,16 +66,10 @@ Passcode: 033826
 | ------------- | ------------- |
 |20:00 - | [help desk](https://github.com/WBSDX/help/wiki/202109orientation#tech-help-desk-for-the-event) (attendance optional)|
 
->September 27
-
-Zoom link: 
- https://zoom.us/j/97218289993?pwd=akZSdWNoOEx3S1JtMXk3Z1o3R3VQdz09
-
-Meeting ID: 972 1828 9993
-
+>September 27 DX Committee's Orientation  
+[Zoom link:https://zoom.us/j/97218289993?pwd=akZSdWNoOEx3S1JtMXk3Z1o3R3VQdz09](https://zoom.us/j/97218289993?pwd=akZSdWNoOEx3S1JtMXk3Z1o3R3VQdz09)  
+Meeting ID: 972 1828 9993  
 Passcode: 398368
-
-**This zoom link above was also e-mailed to our new students' Waseda e-mail account on Sep.21.
 
 | time | contents |
 | ------------- | ------------- |
