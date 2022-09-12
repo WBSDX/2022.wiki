@@ -20,7 +20,7 @@ Short messages from DX committee members, who is coordinating the event.
 
 ## Entrance Ceremony and New Student Orientation
 > **September 21, 2022 on Zoom**
-1.  13:30 - 14:00 JST Entrance Ceremony **by Graduate School of Business and Finance**
+1.  13:30 - 14:00 JST Entrance Ceremony **by Waseda Business School**
 2.  14:00 - 15:30 JST New Student Orientation (Student Support, Facilities, Course Registration, Scholarship etc.)
 [URL:https://zoom.us/j/97717303084?pwd=KzY1bmM1ZWt0N25Kb09lTmlRSzVxdz09](https://zoom.us/j/97717303084?pwd=KzY1bmM1ZWt0N25Kb09lTmlRSzVxdz09)  
 Zoom ID: 977 1730 3084  
