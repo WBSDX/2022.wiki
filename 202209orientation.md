@@ -26,7 +26,8 @@ Short messages from DX committee members, who is coordinating the event.
 Zoom ID: 977 1730 3084  
 Passcoade:734423  
 
-> **September 24, 2022 in-person**  
+> **September 24, 2022 in-person**
+
 11:00 - 12:00 JST Entrance Ceremony **by the university at Waseda Arena, Toyama Campus**  
 See also [https://www.waseda.jp/top/en/news/75872](https://www.waseda.jp/top/en/news/75872)
 
