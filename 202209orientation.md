@@ -85,7 +85,7 @@ Passcode: 398368
 
 ### Social Gathering on Sep. 27th
 We are planning an online social gathering for students to get to know well each other after the DX committee's orientation is finished. This event will be organized by WBS Student Society(WBS3).  
-Please refer to this flyer for the detail including the *zoom link.
+Please refer to this flyer for the detail including the *zoom link.  
 Social Gathering Online by WBS3
 [Social Gathering Online by WBS3](https://waseda.box.com/s/y9qyhxwxatbupinfn7ao7gdzfovvtvaa)  
 Note: The zoom meeting account for this social event differs from that of the orientation.
