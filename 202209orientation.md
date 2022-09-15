@@ -37,7 +37,8 @@ See also [https://www.waseda.jp/top/en/news/75872](https://www.waseda.jp/top/en/
 
 ## WBS Bulletin
 
-WBS Bulletin explains curriculum, completion requirements, Grading System, Awards, University Student Services etc. will be posted on this wiki page when it's ready.
+WBS Bulletin explains curriculum, completion requirements, Grading System, Awards, University Student Services etc. will be posted on this wiki page when it's ready.  
+Posted on Sep. 15 [WBS Bulletin 2022](https://waseda.box.com/s/yqgiddovclxlh1alnsl5qe1pdhx6e2a6)
 
 ## New Student Orientation (scheduled on Sep.21, 2022) Slides
 
