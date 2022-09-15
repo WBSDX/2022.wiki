@@ -83,7 +83,7 @@ Passcode: 398368
 |17:40 - 18:00| Wrap-up (attendance required)|
 |18:30 - 20:00|Social Gathering online (attendance optional)|
 
-### Social Gathering on Sep. 27th
+### Social Gathering on Sep. 27th at 18:30
 We are planning an online social gathering for students to get to know well each other after the DX committee's orientation is finished. This event will be organized by WBS Student Society(WBS3).  
 Please refer to this flyer for the detail including the *zoom link.  
 Flyer: 
