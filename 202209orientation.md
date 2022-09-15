@@ -88,7 +88,10 @@ We are planning an online social gathering for students to get to know well each
 Please refer to this flyer for the detail including the *zoom link.  
 Flyer: 
 [Social Gathering Online by WBS3](https://waseda.box.com/s/y9qyhxwxatbupinfn7ao7gdzfovvtvaa)  
-Note: The zoom meeting account for this social event differs from that of the orientation.
+Note: The zoom meeting account for this social event differs from that of the orientation.  
+Zoom link: https://zoom.us/j/91821435255?pwd=ODF4dk82ajMrdkNZMXZLYW5KT05Rdz09  
+Zoom ID: 918 2143 5255  
+Pass: 592514  
 
 ### Tech help desk for the event
 If you are not tech person, don't worry!
