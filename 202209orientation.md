@@ -42,7 +42,9 @@ Posted on Sep. 15 [WBS Bulletin 2022](https://waseda.box.com/s/yqgiddovclxlh1aln
 
 ## New Student Orientation (scheduled on Sep.21, 2022) Slides
 
-Will be used for the new student orientation on Sep. 21 and be posted on this wiki page when it's ready.
+Slides used for the new student orientation on Sep. 21.  
+[20220921_Orientation_1st Half_Scholarship, Office Services etc](https://waseda.box.com/s/vqpzpkcx7726zj7fpudn1eskqkz5yu6b)  
+[20220921_Orientation_2nd Half_Course Registaratoin](https://waseda.box.com/s/1jq7g2m74m9u7ad3hbxlcwnjjiidpul1)
 
 ## Guideline for the Course Registration for AY2022 Fall
 [Guideline for the Course Registration](https://www.waseda.jp/fcom/wbs/assets/uploads/2022/09/202209_Fall_tebiki_MBA_E.pdf)
